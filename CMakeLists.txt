@@ -3,7 +3,7 @@ cmake_minimum_required(VERSION 3.22)
 project(HolaMundoPlugin VERSION 1.0.0)
 
 # Apuntá esto a donde clonaste JUCE
-add_subdirectory("C:/Users/devandroid/Desktop/JUCE-master/JUCE-master" "JUCE-build")
+add_subdirectory("C:/Users/devandroid/Desktop/JUCE-master" "JUCE-build")
 
 juce_add_plugin(HolaMundoPlugin
     COMPANY_NAME "MiEmpresa"
